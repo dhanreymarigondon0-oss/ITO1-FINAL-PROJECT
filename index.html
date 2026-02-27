@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Profiles</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            text-align: center;
+        }
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 50px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .card button {
+            padding: 8px 15px;
+            border: none;
+            background-color: #007bff;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .card button:hover {
+            background-color: #0056b3;
+        }
+        .info-box {
+            display: none;
+            margin-top: 20px;
+            text-align: left;
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 10px;
+            width: 60%;
+            margin-left: auto;
+            margin-right: auto;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        iframe {
+            margin-top: 10px;
+            border-radius: 10px;
+        }
+    </style>
+
+    <script>
+        function showDhanInfo() {
+            document.getElementById("dhanInfo").style.display = "block";
+            document.getElementById("jaymarkInfo").style.display = "none";
+        }
+
+        function showJaymarkInfo() {
+            document.getElementById("jaymarkInfo").style.display = "block";
+            document.getElementById("dhanInfo").style.display = "none";
+        }
+    </script>
+</head>
+<body>
+
+    <h1>Student Profiles</h1>
+
+    <div class="container">
+        <div class="card">
+            <h2>Dhan</h2>
+            <p>Course: Bachelor in Science in Hospitality Management</p>
+            <button onclick="showDhanInfo()">View Profile</button>
+        </div>
+
+        <div class="card">
+            <h2>Jaymark</h2>
+            <p>Course: Bachelor in Science in Hospitality Management</p>
+            <button onclick="showJaymarkInfo()">View Profile</button>
+        </div>
+    </div>
+
+    <!-- DHAN INFO -->
+    <div id="dhanInfo" class="info-box">
+        <h2>Dhanrey Marigondon - Full Information</h2>
+        <p><strong>Name:</strong> Dhanrey Marigondon</p>
+        <p><strong>Age:</strong> 18</p>
+        <p><strong>Address:</strong> Circumferential Rd. Tanag, Antipolo City</p>
+
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d965.2978480143898!2d121.18004340299673!3d14.588167400000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397bf0021fc6fe5%3A0x90076c692e2dc495!2sGlendas%20Store!5e0!3m2!1sen!2sph!4v1772212821148!5m2!1sen!2sph" 
+            width="200" 
+            height="200" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy">
+        </iframe>
+
+        <p><strong>Birthday:</strong> April 06, 2007</p>
+        <p><strong>Birthplace:</strong> Antipolo City</p>
+        <p><strong>Motto:</strong> "If I don't have to do it, I won't do it. And if I have to do it, I will."</p>
+        <p><strong>Hobby:</strong> Reading Novels</p>
+        <p><strong>Talent:</strong> Waltz Dance</p>
+        <p><strong>Dream Course:</strong> Hospitality Management</p>
+        <p><strong>Why this course:</strong> I choose this course because it makes me enjoy it.</p>
+        <p><strong>Parents:</strong> Danilo Marigondon and Reyalyn Cusilet</p>
+        <p><strong>Parents Work:</strong> Farmer</p>
+        <p><strong>Crush:</strong> Tine</p>
+    </div>
+
+    <!-- JAYMARK INFO -->
+    <div id="jaymarkInfo" class="info-box">
+        <h2>Jaymark M. Pantaleon - Full Information</h2>
+        <p><strong>Name:</strong> Jaymark M. Pantaleon</p>
+        <p><strong>Age:</strong> 18</p>
+        <p><strong>Address:</strong> 361 Birgido Cruz, Pagbilao, Quezon</p>
+
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d123897.82311654845!2d121.57121675802195!3d13.970092325242481!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33a2b3ab430cc855%3A0x253b6a5bec9ae37!2sPagbilao%2C%20Quezon!5e0!3m2!1sen!2sph!4v1772212987135!5m2!1sen!2sph" 
+            width="200" 
+            height="200" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy">
+        </iframe>
+
+        <p><strong>Birthday:</strong> June 19, 2007</p>
+        <p><strong>Birthplace:</strong> Quezon</p>
+        <p><strong>Motto:</strong> "I want to succeed all of my dreams."</p>
+        <p><strong>Hobby:</strong> Chess, ML</p>
+        <p><strong>Talent:</strong> Singing</p>
+        <p><strong>Dream Course:</strong> Hospitality Management</p>
+        <p><strong>Why this course:</strong> Because I want to go to another country and work there.</p>
+        <p><strong>Parents:</strong> Jaisal A. Pantaleon</p>
+        <p><strong>Parents Work:</strong> Construction</p>
+        <p><strong>Crush:</strong> None</p>
+    </div>
+
+</body>
+</html>
